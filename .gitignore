@@ -1,0 +1,15 @@
+*.wav
+*.flac
+*.m4a
+*.mid
+.env
+.venv/
+node_modules/
+dist/
+__pycache__/
+.*_cache/
+*.[mM][pP]3
+*.npy
+*.pt
+*.pth
+*.th
